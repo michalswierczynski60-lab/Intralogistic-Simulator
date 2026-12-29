@@ -5,7 +5,7 @@ IntraSim PLC is an intralogistics simulator for PLC programmers. You build a lin
 **This is a demo version for evaluating the program, without warranty.** In the demo:
 
 - A scene can have at most **20 devices**.
-- A connection to an external controller works for up to **45 minutes per session**; the scene, saving and the internal controller keep working after that.
+- A session lasts **45 minutes** from the first time you enter a scene. After that, the program saves your scene and closes. Start it again to keep working.
 - Some devices are marked “coming soon” and some are still in development.
 
 ## Running
