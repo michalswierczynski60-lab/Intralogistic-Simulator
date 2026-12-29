@@ -24,4 +24,4 @@ The devices are modelled on typical products on the market and simplified. The n
 
 - [Device reference](docs/devices.md)
 
-Version 0.58.0.
+Version 0.59.0.

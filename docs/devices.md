@@ -286,12 +286,12 @@ A rack on both sides of an aisle with a crane that stores and retrieves goods. C
 **Position.** *Position setpoint* selects what the PLC writes:
 
 - **coordinates in mm:** `X_SP`, `Y_SP` and `Z_SP`,
-- **bay number on the rack:** `POS_SP` is the side (1 left, 2 right), two digits of the column and two of the level. 20103 is the right side, column 1, level 3. The same numbers are on the rack,
+- **bay number on the rack:** `POS_SP` is the column and two digits of the level, e.g. 103 is column 1, level 3. The same numbers are on the rack,
 - **number from the position table:** `POS_SP` is a number from the table you set in the panel.
 
-With numbers, `EXT` extends the fork after arrival, and `RAISE` lifts the goods (0 = the fork is under them). For totes and cartons the fork enters 40 mm below the shelf and lifts to 40 mm above it. For pallets it enters the openings 85 mm above the shelf and lifts to 150 mm. `POS_ACT` gives the number at which the crane stands. `POS_SP` = 0 means stand still.
+The fork extends to both sides: `EXT_L` to the left and `EXT_R` to the right. Both bits together or none retract it. In millimetres `Z_SP` is the extension length, and 0 means the middle of the bay. With *Separate signals to extend left and right* off, a single bit `EXT` remains, and the first digit of the number (1 left, 2 right, e.g. 20103) or the sign of `Z_SP` (minus is left) selects the side. Older scenes keep this control.
 
-The fork extends to both sides. The position number selects the side, and in millimetres the sign of `Z_SP` does (minus is left). With *Separate signals to extend left and right* on, `EXT_L` and `EXT_R` select it, and the bay number is only the column and level, for example 103.
+With numbers, the fork extends after arrival, and `RAISE` lifts the goods (0 = the fork is under them). For totes and cartons the fork enters 40 mm below the shelf and lifts to 40 mm above it. For pallets it enters the openings 85 mm above the shelf and lifts to 150 mm. `POS_ACT` gives the number at which the crane stands. `POS_SP` = 0 means stand still.
 
 **Blocked fork.** The fork stops before goods, the rack and other devices (errors 6–9). Reset the error with an edge of `RST` and retract the fork. Other errors disappear with their cause.
 
