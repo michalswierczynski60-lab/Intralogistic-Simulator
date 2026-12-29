@@ -6,6 +6,8 @@ For now this is a DEMO, released to a wider group. I haven't fully decided wheth
 
 A lot of what's in here comes from my experience in warehouse automation. Maybe you'll have some other ideas, and I'd be happy to hear them. I tried to make it as PLUG AND PLAY as I could, so that setting it up isn't overcomplicated. The only overcomplicated part is what the devices can do, or really, how you control them.
 
+The number of devices should make an impression: there are **55** of them in the demo. Have a look through the [device documentation](docs/devices.md) to get to know them.
+
 IntraSim PLC is an intralogistics simulator for PLC programmers. You build a line of conveyors, sensors, drives and cabinets in a 3D hall, write the controller program in LAD or ST, and watch goods move. You can also connect the scene to a real or simulated Siemens PLC and exchange the process image live.
 
 **This is a demo version for evaluating the program, without warranty.** In the demo:
