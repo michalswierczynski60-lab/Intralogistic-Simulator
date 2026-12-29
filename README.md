@@ -58,7 +58,7 @@ Version 0.59.1.
 
 ## Antivirus warnings
 
-Some antivirus engines may flag `IntraSim.exe`, and Windows may warn you before the first start. We believe these are false alarms. The program is a fresh release that few people have downloaded, and it has no digital signature yet, so some engines treat it as suspicious. Labels such as "Generic", "Heur" or "ML" usually mean an automatic guess, not a match with a known virus.
+Some antivirus engines may flag `IntraSim.exe`, and Windows may warn you before the first start. I believe these are false alarms. The program is a fresh release that few people have downloaded, and it has no digital signature yet, so some engines treat it as suspicious. Labels such as "Generic", "Heur" or "ML" usually mean an automatic guess, not a match with a known virus.
 
 You can check your copy yourself:
 
