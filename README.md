@@ -54,4 +54,16 @@ The devices are modelled on typical products on the market and simplified. The n
 
 - [Device reference](docs/devices.md)
 
-Version 0.59.0.
+Version 0.59.1.
+
+## Antivirus warnings
+
+Some antivirus engines may flag `IntraSim.exe`, and Windows may warn you before the first start. We believe these are false alarms. The program is a fresh release that few people have downloaded, and it has no digital signature yet, so some engines treat it as suspicious. Labels such as "Generic", "Heur" or "ML" usually mean an automatic guess, not a match with a known virus.
+
+You can check your copy yourself:
+
+1. Download it only from the Releases page of this repository.
+2. Run `Get-FileHash IntraSim.exe` in PowerShell. The SHA-256 of the current release is `c16044ec93fce03a959f7375bec82f8b56a873e3500e2b1985782aa1862b2e55`.
+3. See the [VirusTotal report for exactly this file](https://www.virustotal.com/gui/file/c16044ec93fce03a959f7375bec82f8b56a873e3500e2b1985782aa1862b2e55).
+
+Please do not turn off your antivirus. If the hash is different or you are not sure, do not run the file.
