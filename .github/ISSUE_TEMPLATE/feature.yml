@@ -1,0 +1,20 @@
+name: Suggestion
+description: A device or feature you would like to have
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You can write in English or Polish (możesz pisać po polsku).
+
+        ⚠️ **Issues are public.** Do not attach confidential files from your plant.
+  - type: textarea
+    id: what
+    attributes:
+      label: Which device or feature?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What do you need it for?
